@@ -7,8 +7,8 @@
 
 body {
     font-family: 'Segoe UI', 'Times New Roman', sans-serif;
-    background-color: #fad4d4;
-    color: #00d9ff;
+    background-color: #f4f6f9;
+    color: #333333;
     line-height: 1.6;
 }
 
@@ -19,7 +19,7 @@ body > * {
 }
 
 header {
-    background: linear-gradient(135deg, #ff0000, #ff6666);
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
     color: white;
     text-align: center;
     border-radius: 12px;
@@ -37,22 +37,22 @@ header {
 }
 
 section {
-    background-color: aquamarine;
+    background-color: white;
     border-radius: 10px;
     padding: 25px;
     margin-bottom: 20px;
-    box-shadow: 0 2px 8px rgba(0, 109, 128, 0.3);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 section h2 {
-    color: #0086a3;
-    border-bottom: 2px solid #00a2ff;
+    color: #1e3a8a;
+    border-bottom: 2px solid #3b82f6;
     padding-bottom: 8px;
     margin-bottom: 15px;
 }
 
 section h3 {
-    color: #007c91;
+    color: #f0f4ff;
     margin: 10px 0;
 }
 
@@ -62,7 +62,7 @@ section ul {
 
 section li {
     padding: 8px 0;
-    border-bottom: 1px dashed #00ffd5;
+    border-bottom: 1px dashed #1e3a8a;
 }
 
 section li:last-child {
@@ -81,14 +81,14 @@ section li:last-child {
 
 footer {
     text-align: center;
-    background-color: #ff6666;
+    background-color: #1e3a8a;
     color: white;
-    border-radius: 10px;
+    border-radius: 12px;
     padding: 20px;
 }
 
 footer a {
-    color: white;
+    color: #93c5fd;
     text-decoration: none;
     margin: 0 8px;
 }
