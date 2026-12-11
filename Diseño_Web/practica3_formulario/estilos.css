@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; max-width: 420px; margin: 40px auto; padding: 0 16px; }
+input, textarea { display: block; width: 100%; box-sizing: border-box; padding: 10px; margin-bottom: 10px; font-size: 1em; font-family: inherit; }
+button { padding: 10px 18px; font-size: 1em; cursor: pointer; }
+#mensaje-error { color: #b91c1c; font-weight: bold; }
+#mensaje-exito { color: #15803d; font-weight: bold; }
